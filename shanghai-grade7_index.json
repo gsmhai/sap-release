@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "name": "上海七年级题库集",
+  "banks": [
+    {
+      "name": "上海七年级英语",
+      "subject": "英语",
+      "level": "七年级",
+      "count": 52,
+      "author": "WorkBuddy",
+      "license": "CC BY 4.0",
+      "description": "上海七年级英语专项题库，语法、词汇与情景交际，五种题型，52 题。",
+      "file": "shanghai-grade7-english.json",
+      "url": "https://gh-proxy.org/raw.githubusercontent.com/gsmhai/sap-release/refs/heads/main/shanghai-grade7-english.json",
+      "sha256": "4fe04a7a2df2bd577e559cc67d07461dcefe8f636662adac6fa54a232b97f7fe"
+    },
+    {
+      "name": "上海七年级综合",
+      "subject": "综合",
+      "level": "七年级",
+      "count": 52,
+      "author": "WorkBuddy",
+      "license": "CC BY 4.0",
+      "description": "上海七年级综合题库，覆盖数学、语文、英语、科学等，五种题型，52 题。",
+      "file": "shanghai-grade7.json",
+      "url": "https://gh-proxy.org/raw.githubusercontent.com/gsmhai/sap-release/refs/heads/main/shanghai-grade7.json",
+      "sha256": "36a875bd50670ce4b9cc47a3941b89a5094db9a1539b99bc3ed56051ae72863b"
+    }
+  ]
+}
