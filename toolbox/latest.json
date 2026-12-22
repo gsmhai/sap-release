@@ -1,10 +1,10 @@
 {
   "version": "1.1.4",
   "notes": "SAPToolbox automated build",
-  "pub_date": "2026-12-21T16:36:41Z",
+  "pub_date": "2026-12-22T10:56:53Z",
   "platforms": {
     "windows-x86_64-single": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQXMwK2NFaE5UVnNPdUcyc01kQmlNOUZXMy93UFl2d1pKa0paUW1UdVB2Z3BOZ3ByWmF5Ulk3QmhtUXBQL01tbW90cHE0cDhyUFJLRkJNLzEyaFp2WTU3WlJiZ0s4ZWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODcxMDAxCWZpbGU6U0FQVG9vbGJveC43egl2ZXJzaW9uOjEuMS40Ck5iakg5V2hkUWlieDZMZGhNWFI2Vk4xTmdYSm5IdkFsbTNMaExpanRVSkVaR0pXMVZXTDV3OHdreFczVXltcnVzZEtaR1VLUTBOdE1UbkpLY2lwVkFBPT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQXMwK2NFaE5UVmhrZWVIcmpXTUVMUDZxTTAwMG9RZG5lRS94TVZuc3BJU0NWY3JUempUZUVodjZsN2JJc0U1RUVGTGtrRldQNUQ3dm5sZEVxZEN4MUEzaEVaY3hvbndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM3MDEzCWZpbGU6U0FQVG9vbGJveC43egl2ZXJzaW9uOjEuMS40CmhtRnNzb2NNOHJXaE9sNTFrcmh2NGtTV0YvWWdQVWxuaFh3ODVjKzBMdTQ1bHpNMGoyYlpOQW45TU5ROFcxRU5VNkZRbkxoRGlraUk5UXJkcENBMkN3PT0K",
       "url": "https://gsmhai.github.io/sap-release/toolbox/SAPToolbox.7z?v=1.1.4"
     }
   }
